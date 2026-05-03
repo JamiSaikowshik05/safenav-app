@@ -1,0 +1,8 @@
+
+> frontend@0.1.0 start
+> next start --port 3002
+
+▲ Next.js 16.2.1
+- Local:         http://localhost:3002
+- Network:       http://192.168.246.1:3002
+✓ Ready in 468ms
